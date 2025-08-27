@@ -1,0 +1,32 @@
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.exe
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.deps.json
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.runtimeconfig.json
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.dll
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.pdb
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador_de_Clics.Form1.resources
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.csproj.GenerateResource.cache
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.AssemblyInfoInputs.cache
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.AssemblyInfo.cs
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.csproj.CoreCompileInputs.cache
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.dll
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\refint\Contador de Clics.dll
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.pdb
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.genruntimeconfig.cache
+C:\Users\Byron Alvarez\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\ref\Contador de Clics.dll
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.exe
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.deps.json
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.runtimeconfig.json
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.dll
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\bin\Debug\net8.0-windows\Contador de Clics.pdb
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador_de_Clics.Form1.resources
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.csproj.GenerateResource.cache
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.AssemblyInfoInputs.cache
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.AssemblyInfo.cs
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.csproj.CoreCompileInputs.cache
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.dll
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\refint\Contador de Clics.dll
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.pdb
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\Contador de Clics.genruntimeconfig.cache
+C:\Users\corte\Desktop\Contador de Clics\Contador de Clics\obj\Debug\net8.0-windows\ref\Contador de Clics.dll

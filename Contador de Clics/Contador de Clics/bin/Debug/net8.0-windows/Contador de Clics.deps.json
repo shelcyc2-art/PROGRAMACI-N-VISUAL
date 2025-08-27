@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Contador de Clics/1.0.0": {
+        "runtime": {
+          "Contador de Clics.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Contador de Clics/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

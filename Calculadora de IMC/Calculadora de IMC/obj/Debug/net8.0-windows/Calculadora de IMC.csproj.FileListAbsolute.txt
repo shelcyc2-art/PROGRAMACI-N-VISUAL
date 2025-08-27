@@ -1,0 +1,32 @@
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.exe
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.deps.json
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.runtimeconfig.json
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.dll
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.pdb
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora_de_IMC.Form1.resources
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.csproj.GenerateResource.cache
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.AssemblyInfoInputs.cache
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.AssemblyInfo.cs
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.csproj.CoreCompileInputs.cache
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.dll
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\refint\Calculadora de IMC.dll
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.pdb
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.genruntimeconfig.cache
+C:\Users\Byron Alvarez\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\ref\Calculadora de IMC.dll
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.exe
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.deps.json
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.runtimeconfig.json
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.dll
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\bin\Debug\net8.0-windows\Calculadora de IMC.pdb
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora_de_IMC.Form1.resources
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.csproj.GenerateResource.cache
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.AssemblyInfoInputs.cache
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.AssemblyInfo.cs
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.csproj.CoreCompileInputs.cache
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.dll
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\refint\Calculadora de IMC.dll
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.pdb
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\Calculadora de IMC.genruntimeconfig.cache
+C:\Users\corte\Desktop\Calculadora de IMC\Calculadora de IMC\obj\Debug\net8.0-windows\ref\Calculadora de IMC.dll

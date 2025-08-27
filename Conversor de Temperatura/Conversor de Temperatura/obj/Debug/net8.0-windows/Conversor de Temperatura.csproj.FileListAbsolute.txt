@@ -1,0 +1,32 @@
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.exe
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.deps.json
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.runtimeconfig.json
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.dll
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.pdb
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor_de_Temperatura.Form1.resources
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.csproj.GenerateResource.cache
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.AssemblyInfoInputs.cache
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.AssemblyInfo.cs
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.csproj.CoreCompileInputs.cache
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.dll
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\refint\Conversor de Temperatura.dll
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.pdb
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.genruntimeconfig.cache
+C:\Users\Byron Alvarez\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\ref\Conversor de Temperatura.dll
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.exe
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.deps.json
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.runtimeconfig.json
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.dll
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\bin\Debug\net8.0-windows\Conversor de Temperatura.pdb
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor_de_Temperatura.Form1.resources
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.csproj.GenerateResource.cache
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.AssemblyInfoInputs.cache
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.AssemblyInfo.cs
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.csproj.CoreCompileInputs.cache
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.dll
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\refint\Conversor de Temperatura.dll
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.pdb
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\Conversor de Temperatura.genruntimeconfig.cache
+C:\Users\corte\Desktop\Conversor de Temperatura\Conversor de Temperatura\obj\Debug\net8.0-windows\ref\Conversor de Temperatura.dll
